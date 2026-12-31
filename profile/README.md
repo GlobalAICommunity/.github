@@ -26,7 +26,7 @@ We are a community of AI developers who teach each other. Since 2017, local volu
 
 - **[Chapter events](https://globalai.community/events):** meetups and workshops organized by local volunteers, all year round.
 - **[Global AI Conference](https://conference.globalai.community/):** a free, one-day conference for developers who build AI agents, previously called AgentCon. The 2027 tour visits 10 cities.
-- **[Global AI Academy](https://globalai.community/academy):** free courses and learning paths, including paths for the OpenAI API, the Claude API and Microsoft's MAI models.
+- **[Global AI Academy](https://globalai.community/academy):** free online courses made by community members.
 - **[Global AI Weekly](https://globalai.community/weekly):** a newsletter with AI news and resources for developers.
 
 ### Community events in 2027
@@ -38,6 +38,16 @@ We are a community of AI developers who teach each other. Since 2017, local volu
 | February to April | [Global AI Bootcamp](https://globalai.community/events/bootcamp-2027) |
 | May and June | [Global AI Connect](https://globalai.community/events/ai-connect) |
 | July and August | [Global AI Construct](https://globalai.community/events/construct) |
+
+## Learn for free
+
+The [Global AI Academy](https://globalai.community/academy) has short courses you can take one at a time. In a learning path, you build one Python app across several courses.
+
+- **[Build with the OpenAI API](https://globalai.community/academy/paths/build-with-the-openai-api):** nine courses. You build an AI tutor.
+- **[Build with the Claude API](https://globalai.community/academy/paths/build-with-the-claude-api):** nine courses. You build a research assistant.
+- **[Build with Microsoft AI (MAI) models](https://globalai.community/academy/paths/build-with-mai-models):** six courses. You build a small podcast studio.
+
+New to AI? Start with [Generative AI Essentials](https://globalai.community/academy/generative-ai-essentials). It takes about 25 minutes and needs no code.
 
 ## Workshops you can use
 
